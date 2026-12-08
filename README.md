@@ -14,17 +14,17 @@ go run . example.txt   # uses another file
 
 ## Progress
 
-| Day | Puzzle | Stars |
-| :-: | --- | :-: |
-| [1](https://adventofcode.com/2026/day/1) | | |
-| [2](https://adventofcode.com/2026/day/2) | | |
-| [3](https://adventofcode.com/2026/day/3) | | |
-| [4](https://adventofcode.com/2026/day/4) | | |
-| [5](https://adventofcode.com/2026/day/5) | | |
-| [6](https://adventofcode.com/2026/day/6) | | |
-| [7](https://adventofcode.com/2026/day/7) | | |
-| [8](https://adventofcode.com/2026/day/8) | | |
-| [9](https://adventofcode.com/2026/day/9) | | |
-| [10](https://adventofcode.com/2026/day/10) | | |
-| [11](https://adventofcode.com/2026/day/11) | | |
-| [12](https://adventofcode.com/2026/day/12) | | |
+| Day | Puzzle |
+| :-: | --- |
+| [1](https://adventofcode.com/2026/day/1) | Dusty Shed |
+| [2](https://adventofcode.com/2026/day/2) | |
+| [3](https://adventofcode.com/2026/day/3) | |
+| [4](https://adventofcode.com/2026/day/4) | |
+| [5](https://adventofcode.com/2026/day/5) | |
+| [6](https://adventofcode.com/2026/day/6) | |
+| [7](https://adventofcode.com/2026/day/7) | |
+| [8](https://adventofcode.com/2026/day/8) | |
+| [9](https://adventofcode.com/2026/day/9) | |
+| [10](https://adventofcode.com/2026/day/10) | |
+| [11](https://adventofcode.com/2026/day/11) | |
+| [12](https://adventofcode.com/2026/day/12) | |
