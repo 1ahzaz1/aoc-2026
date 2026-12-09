@@ -18,9 +18,31 @@ func main() {
 }
 
 func part1(in string) int {
-	return 0
+	pos, dist := 0, 0
+	for _, c := range in {
+		next := strings.IndexRune("roygbv", c)
+		dist += (next-pos+5)%6 + 1
+		pos = next
+	}
+	return dist
 }
 
 func part2(in string) int {
-	return 0
+	left := [6]int{}
+	for _, c := range in {
+		left[strings.IndexRune("roygbv", c)]++
+	}
+	pos, dist := 0, 0
+	for range in {
+		for k := range 6 {
+			next := (pos - k + 6) % 6
+			if left[next] > 0 {
+				left[next]--
+				dist += 6 - k
+				pos = next
+				break
+			}
+		}
+	}
+	return dist
 }
