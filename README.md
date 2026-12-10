@@ -2,7 +2,7 @@
 
 My [Advent of Code 2026](https://adventofcode.com/2026) solutions in Go, using only the standard library.
 
-Puzzle inputs aren't committed, as the [AoC FAQ](https://adventofcode.com/2026/about) asks.
+The goal is to brush up on and improve my Go programming skills, with no AI, and have fun along the way.
 
 ## Running
 
